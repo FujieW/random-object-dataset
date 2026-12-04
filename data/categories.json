@@ -1,0 +1,232 @@
+{
+  "source": "https://randomobjectgeneratoronline.com/",
+  "license": "MIT",
+  "total_unique_objects": 1240,
+  "total_category_assignments": 2133,
+  "categories": [
+    {
+      "code": "ev",
+      "slug": "everyday",
+      "name": "Everyday & Household",
+      "primary_count": 80,
+      "total_tagged_count": 107,
+      "examples": [
+        "Table Lamp",
+        "Ceramic Mug",
+        "Throw Pillow",
+        "Wall Clock",
+        "Doorstop Wedge"
+      ]
+    },
+    {
+      "code": "dr",
+      "slug": "drawing",
+      "name": "Drawing & Sketch",
+      "primary_count": 80,
+      "total_tagged_count": 200,
+      "examples": [
+        "Glass Hourglass",
+        "Origami Crane",
+        "Ceramic Teapot",
+        "Antique Lantern",
+        "Spiral Seashell"
+      ]
+    },
+    {
+      "code": "ki",
+      "slug": "kitchen",
+      "name": "Kitchen & Food",
+      "primary_count": 85,
+      "total_tagged_count": 124,
+      "examples": [
+        "Cast Iron Skillet",
+        "Wooden Spoon",
+        "Wire Whisk",
+        "Butcher Block Board",
+        "Cutting Board"
+      ]
+    },
+    {
+      "code": "of",
+      "slug": "office",
+      "name": "Office & School",
+      "primary_count": 75,
+      "total_tagged_count": 141,
+      "examples": [
+        "Stapler",
+        "Paperclip",
+        "Binder Clip",
+        "Fountain Pen",
+        "Mechanical Pencil"
+      ]
+    },
+    {
+      "code": "na",
+      "slug": "nature",
+      "name": "Nature & Outdoors",
+      "primary_count": 85,
+      "total_tagged_count": 143,
+      "examples": [
+        "Pinecone",
+        "Acorn",
+        "Maple Leaf",
+        "River Pebble",
+        "Driftwood Branch"
+      ]
+    },
+    {
+      "code": "te",
+      "slug": "tech",
+      "name": "Tech & Gadgets",
+      "primary_count": 75,
+      "total_tagged_count": 107,
+      "examples": [
+        "Smartphone",
+        "Laptop Computer",
+        "Tablet Stylus",
+        "Over-Ear Headphones",
+        "Wireless Earbuds Case"
+      ]
+    },
+    {
+      "code": "cl",
+      "slug": "clothing",
+      "name": "Clothing & Accessories",
+      "primary_count": 80,
+      "total_tagged_count": 121,
+      "examples": [
+        "Baseball Cap",
+        "Knit Beanie",
+        "Sun Hat",
+        "Fedora Hat",
+        "Top Hat"
+      ]
+    },
+    {
+      "code": "tr",
+      "slug": "travel",
+      "name": "Travel & Transport",
+      "primary_count": 75,
+      "total_tagged_count": 156,
+      "examples": [
+        "Rolling Suitcase",
+        "Leather Trunk",
+        "Passport Holder",
+        "Luggage Tag",
+        "Boarding Pass"
+      ]
+    },
+    {
+      "code": "sp",
+      "slug": "sports",
+      "name": "Sports & Games",
+      "primary_count": 75,
+      "total_tagged_count": 102,
+      "examples": [
+        "Soccer Ball",
+        "Basketball",
+        "Tennis Ball",
+        "Tennis Racket",
+        "Baseball Glove"
+      ]
+    },
+    {
+      "code": "mu",
+      "slug": "music-art",
+      "name": "Music & Art",
+      "primary_count": 75,
+      "total_tagged_count": 117,
+      "examples": [
+        "Acoustic Guitar",
+        "Ukulele",
+        "Violin",
+        "Violin Bow",
+        "Grand Piano Key"
+      ]
+    },
+    {
+      "code": "to",
+      "slug": "tools",
+      "name": "Tools & Hardware",
+      "primary_count": 75,
+      "total_tagged_count": 106,
+      "examples": [
+        "Claw Hammer",
+        "Rubber Mallet",
+        "Flathead Screwdriver",
+        "Phillips Screwdriver",
+        "Adjustable Wrench"
+      ]
+    },
+    {
+      "code": "vi",
+      "slug": "vintage",
+      "name": "Vintage & Antique",
+      "primary_count": 75,
+      "total_tagged_count": 150,
+      "examples": [
+        "Vintage Typewriter",
+        "Rotary Telephone",
+        "Gramophone",
+        "Pocket Compass",
+        "Brass Spyglass"
+      ]
+    },
+    {
+      "code": "fa",
+      "slug": "fantasy",
+      "name": "Fantasy & Sci-Fi",
+      "primary_count": 75,
+      "total_tagged_count": 94,
+      "examples": [
+        "Crystal Ball",
+        "Spellbook Tome",
+        "Potion Vial",
+        "Wooden Wand",
+        "Enchanted Lantern"
+      ]
+    },
+    {
+      "code": "we",
+      "slug": "weird",
+      "name": "Weird & Quirky",
+      "primary_count": 75,
+      "total_tagged_count": 103,
+      "examples": [
+        "Rubber Duck",
+        "Rubber Chicken",
+        "Disco Ball",
+        "Lava Lamp",
+        "Plasma Globe"
+      ]
+    },
+    {
+      "code": "kd",
+      "slug": "classroom-kids",
+      "name": "Classroom Safe (Kids)",
+      "primary_count": 80,
+      "total_tagged_count": 225,
+      "examples": [
+        "Teddy Bear",
+        "Wooden Building Blocks",
+        "Toy Train",
+        "Toy Dump Truck",
+        "Toy Sailboat"
+      ]
+    },
+    {
+      "code": "wr",
+      "slug": "writing-rpg",
+      "name": "Writing & RPG Props",
+      "primary_count": 75,
+      "total_tagged_count": 137,
+      "examples": [
+        "Torn Map Fragment",
+        "Locked Diary",
+        "Sealed Envelope",
+        "Brass Key",
+        "Faded Photograph"
+      ]
+    }
+  ]
+}
