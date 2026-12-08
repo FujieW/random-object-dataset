@@ -22,7 +22,7 @@ No install, no sign-up, zero server uploads, and zero watermarks (works on deskt
 
 - **[Compare Random Object Generators](https://randomobjectgeneratoronline.com/compare-random-object-generators)** — Side-by-side comparison vs. legacy randomizers and AI chatbots.
 - **[Commercial & Classroom License](https://randomobjectgeneratoronline.com/license)** — Explicit reuse rights for YouTube, classrooms, books, games, and tabletop RPGs.
-- **Full Handbook (GitBook source)**: See [`docs/SUMMARY.md`](docs/SUMMARY.md) and [`gitbook-docs.yaml`](gitbook-docs.yaml).
+- **Full Handbook (GitBook)**: [faddei-tools.gitbook.io/random-object-generator](https://faddei-tools.gitbook.io/random-object-generator/) — complete drawing reference guide, Pictionary rules, classroom ESL drills, Tool-to-AI workflow, and schema reference (source in [`docs/SUMMARY.md`](docs/SUMMARY.md) & [`gitbook-docs.yaml`](gitbook-docs.yaml)).
 
 ---
 
