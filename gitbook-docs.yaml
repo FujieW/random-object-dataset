@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Random Object Generator & Dataset Handbook
+  structure:
+    - type: space
+      key: object-handbook
+      title: Object Generator Handbook
+      path: handbook
+      default: true
+      content:
+        directory: ./docs

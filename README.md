@@ -1,24 +1,34 @@
 # Random Object Dataset (1,240 Curated SFW Everyday Objects)
 
-An open, MIT-licensed **JSON & CSV dataset of 1,240 curated, classroom-safe everyday objects** across **16 categories** (2,133 primary + secondary category assignments), complete with difficulty ratings, visual cues for sketching, and short story hooks—plus a zero-dependency Python CLI picker.
+An open, MIT-licensed **JSON & CSV dataset of 1,240 curated, brand-free, classroom-safe physical objects** across **16 categories** (2,133 primary + secondary category assignments), complete with difficulty ratings, visual cues for sketching, and short story hooks—plus zero-dependency Python & Node.js Fisher-Yates pickers and a full GitBook handbook.
 
-Built to power the free browser tool at **[Random Object Generator Online](https://randomobjectgeneratoronline.com/)**.
+Built to power the 100% client-side browser tool at **[Random Object Generator Online](https://randomobjectgeneratoronline.com/)**.
 
 ---
 
-## Try It Live in Your Browser
+## Try It Live in Your Browser (7 Dedicated Modes)
 
-No install or sign-up required:
+No install, no sign-up, zero server uploads, and zero watermarks (works on desktop, iPhone, iPad, Android, and school Chromebooks):
 
-- **[Random Object Generator](https://randomobjectgeneratoronline.com/)** — Generate 1–24 objects at once with 16 category filters, A–Z letter filter, Pin-to-Lock individual cards, persistent No-Repeats mode across page reloads, Copy + Category & Details, Share URL, CSV/TXT export, and 1200×675 PNG challenge cards.
-- **[Random Objects to Draw](https://randomobjectgeneratoronline.com/random-objects-to-draw)** — Drawing-mode workbench with visual shape/texture cues, silhouette prompts, and 10 one-click sketch challenges.
-- **[Pictionary Word Generator](https://randomobjectgeneratoronline.com/pictionary-word-generator)** — Single-card party mode with Easy / Medium / Hard difficulty badges, themed packs, and a built-in countdown timer.
+- **[Random Object Generator](https://randomobjectgeneratoronline.com/)** — General 1–24 object picker across 16 categories with A–Z filter, Pin-to-Lock individual cards, persistent `localStorage` No Repeats, Copy + Category & Details, Share URL, CSV/TXT export, and watermark-free 1200×675 HTML5 Canvas PNG challenge cards.
+- **[Random Objects to Draw](https://randomobjectgeneratoronline.com/random-objects-to-draw)** — Drawing-mode workbench featuring **52 built-in 4:3 still-life reference photos** (clickable zoom lightbox + `With Ref Photos (52)` filter, expanding toward 200 photos), 1-click Wikimedia Commons lookup for all remaining items, 24 art style modifiers, and a 5/10/15-minute sketch timer.
+- **[Pictionary Word Generator](https://randomobjectgeneratoronline.com/pictionary-word-generator)** — Party & classroom mode with Easy / Medium / Hard difficulty filters, pass-the-phone **Hide Words** blur shield, 60-second timer, and Team A vs. Team B scoreboard.
+- **[Random Household Object Generator](https://randomobjectgeneratoronline.com/random-household-object-generator)** — Preloaded to 107 Everyday & Household items (default Count = 5) for Zoom scavenger hunts, ESL home vocabulary drills, and improv props.
+- **[Random Writing Prompt Objects](https://randomobjectgeneratoronline.com/random-writing-prompt-objects)** — Preloaded to 137 Writing & RPG Props with 80 curated narrative hooks and rotating Story Quest frames for fiction writers and D&D/tabletop GMs.
+- **[Classroom Random Object Generator](https://randomobjectgeneratoronline.com/classroom-random-object-generator)** — Preloaded to 225 hand-vetted Classroom Safe (Kids) items with A–Z phonics filters and Google Docs export for zero-login school Chromebooks and iPads.
+- **[Obscure Object Generator](https://randomobjectgeneratoronline.com/obscure-object-generator)** — Preloaded to 103 Weird & Quirky physical curiosities with 1-click jumps to Vintage & Antique and Fantasy & Sci-Fi oddities.
+
+### Reference, Comparison & Documentation
+
+- **[Compare Random Object Generators](https://randomobjectgeneratoronline.com/compare-random-object-generators)** — Side-by-side comparison vs. legacy randomizers and AI chatbots.
+- **[Commercial & Classroom License](https://randomobjectgeneratoronline.com/license)** — Explicit reuse rights for YouTube, classrooms, books, games, and tabletop RPGs.
+- **Full Handbook (GitBook source)**: See [`docs/SUMMARY.md`](docs/SUMMARY.md) and [`gitbook-docs.yaml`](gitbook-docs.yaml).
 
 ---
 
 ## Dataset Highlights
 
-- **1,240 unique concrete objects** — zero abstract filler words, zero duplicates, zero trademarked brand names.
+- **1,240 unique concrete physical objects** — zero abstract nouns (no *"freedom"* or *"strategy"*), zero duplicates, zero trademarked consumer brands.
 - **Classroom-safe (SFW)** — audited for schools, ESL vocabulary drills, family Pictionary, improv theater, and art workshops.
 - **Rich metadata per object**:
   - `id`: stable lowercase kebab-case slug (e.g. `ceramic-mug`)
@@ -32,24 +42,24 @@ No install or sign-up required:
 
 ## Categories (16)
 
-| Category | Slug | Primary Items | Total Tagged (Primary + Secondary) | Examples |
-| --- | --- | ---: | ---: | --- |
-| Everyday & Household | `everyday` | 80 | 107 | Table Lamp, Ceramic Mug, Throw Pillow, Wall Clock |
-| Drawing & Sketch | `drawing` | 80 | 200 | Glass Hourglass, Origami Crane, Ceramic Teapot, Antique Lantern |
-| Kitchen & Food | `kitchen` | 85 | 124 | Cast Iron Skillet, Wooden Spoon, Wire Whisk, Rolling Pin |
-| Office & School | `office` | 75 | 141 | Stapler, Paperclip, Fountain Pen, Mechanical Pencil |
-| Nature & Outdoors | `nature` | 85 | 143 | Pinecone, Acorn, Maple Leaf, River Pebble |
-| Tech & Gadgets | `tech` | 75 | 107 | Smartphone, Laptop Computer, Mechanical Keyboard, USB Flash Drive |
-| Clothing & Accessories | `clothing` | 80 | 121 | Baseball Cap, Knit Beanie, Sun Hat, Winter Scarf |
-| Travel & Transport | `travel` | 75 | 156 | Rolling Suitcase, Passport Holder, Luggage Tag, Brass Compass |
-| Sports & Games | `sports` | 75 | 102 | Soccer Ball, Basketball, Tennis Racket, Bowling Pin |
-| Music & Art | `music-art` | 75 | 117 | Acoustic Guitar, Ukulele, Violin, Harmonica |
-| Tools & Hardware | `tools` | 75 | 106 | Claw Hammer, Rubber Mallet, Adjustable Wrench, Socket Ratchet |
-| Vintage & Antique | `vintage` | 75 | 150 | Vintage Typewriter, Rotary Telephone, Gramophone, Brass Spyglass |
-| Fantasy & Sci-Fi | `fantasy` | 75 | 94 | Crystal Ball, Spellbook Tome, Potion Vial, Rune Stone |
-| Weird & Quirky | `weird` | 75 | 103 | Rubber Duck, Disco Ball, Lava Lamp, Plasma Globe |
-| Classroom Safe (Kids) | `classroom-kids` | 80 | 225 | Teddy Bear, Wooden Building Blocks, Toy Train, Dollhouse |
-| Writing & RPG Props | `writing-rpg` | 75 | 137 | Torn Map Fragment, Locked Diary, Sealed Envelope, Cipher Wheel |
+| Category | Slug | Code | Primary Items | Total Tagged (Primary + Secondary) | Examples |
+| --- | --- | :---: | ---: | ---: | --- |
+| Classroom Safe (Kids) | `classroom-kids` | `kd` | 80 | 225 | Teddy Bear, Wooden Building Blocks, Toy Train, Dollhouse |
+| Drawing & Sketch | `drawing` | `dr` | 80 | 200 | Glass Hourglass, Origami Crane, Ceramic Teapot, Sculpted Bust |
+| Travel & Transport | `travel` | `tr` | 75 | 156 | Rolling Suitcase, Passport Holder, Luggage Tag, Brass Compass |
+| Vintage & Antique | `vintage` | `vi` | 75 | 150 | Vintage Typewriter, Rotary Telephone, Gramophone, Brass Spyglass |
+| Nature & Outdoors | `nature` | `na` | 85 | 143 | Pinecone, Acorn, Maple Leaf, River Pebble |
+| Office & School | `office` | `of` | 75 | 141 | Stapler, Paperclip, Fountain Pen, Mechanical Pencil |
+| Writing & RPG Props | `writing-rpg` | `wr` | 75 | 137 | Torn Map Fragment, Locked Diary, Sealed Envelope, Cipher Wheel |
+| Kitchen & Food | `kitchen` | `ki` | 85 | 124 | Cast Iron Skillet, Wooden Spoon, Wire Whisk, Rolling Pin |
+| Clothing & Accessories | `clothing` | `cl` | 80 | 121 | Baseball Cap, Knit Beanie, Sun Hat, Winter Scarf |
+| Music & Art | `music-art` | `mu` | 75 | 117 | Acoustic Guitar, Ukulele, Violin, Harmonica |
+| Everyday & Household | `everyday` | `ev` | 80 | 107 | Table Lamp, Ceramic Mug, Throw Pillow, Wall Clock |
+| Tech & Gadgets | `tech` | `te` | 75 | 107 | Smartphone, Laptop Computer, Mechanical Keyboard, USB Flash Drive |
+| Tools & Hardware | `tools` | `to` | 75 | 106 | Claw Hammer, Rubber Mallet, Adjustable Wrench, Socket Ratchet |
+| Weird & Quirky | `weird` | `we` | 75 | 103 | Rubber Duck, Disco Ball, Lava Lamp, Plasma Globe |
+| Sports & Games | `sports` | `sp` | 75 | 102 | Soccer Ball, Basketball, Tennis Racket, Bowling Pin |
+| Fantasy & Sci-Fi | `fantasy` | `fa` | 75 | 94 | Crystal Ball, Spellbook Tome, Potion Vial, Rune Stone |
 
 ---
 
@@ -58,12 +68,23 @@ No install or sign-up required:
 ```text
 .
 ├── data/
-│   ├── objects.json       # Full 1,240-object catalog with metadata
-│   ├── objects.csv        # Flat UTF-8 CSV for spreadsheets, Python, and R
-│   └── categories.json    # Summary metadata and counts for all 16 categories
+│   ├── objects.json                         # Full 1,240-object catalog with metadata
+│   ├── objects.csv                          # Flat UTF-8 CSV for spreadsheets, Python, and R
+│   └── categories.json                      # Summary metadata and counts for all 16 categories
+├── docs/                                    # GitBook Handbook source
+│   ├── README.md                            # Overview & client-side architecture
+│   ├── SUMMARY.md                           # GitBook sidebar table of contents
+│   ├── drawing-prompts-and-reference-photos.md
+│   ├── pictionary-and-party-game-guide.md
+│   ├── classroom-and-esl-teaching-guide.md
+│   ├── writing-prompts-rpg-and-obscure-objects.md
+│   └── dataset-schema-cli-and-license.md
+├── examples/
+│   └── fisher-yates-picker.mjs              # Zero-dependency Node.js ES module picker
 ├── scripts/
-│   └── pick_objects.py    # Zero-dependency Python 3 CLI random object picker
-├── LICENSE                # MIT License
+│   └── pick_objects.py                      # Zero-dependency Python 3 CLI picker
+├── gitbook-docs.yaml                        # GitBook Git Sync configuration
+├── LICENSE                                  # MIT License
 └── README.md
 ```
 
@@ -84,17 +105,14 @@ python3 scripts/pick_objects.py --category classroom-kids --difficulty easy --le
 python3 scripts/pick_objects.py --category writing-rpg --count 10 --seed 42 --format json
 ```
 
-### JavaScript / Node.js
+### Node.js ES Module (Zero Dependencies)
 
-```js
-import fs from "node:fs";
+```bash
+# Pick 3 unbiased random objects using Fisher-Yates shuffle
+node examples/fisher-yates-picker.mjs --category drawing --count 3
 
-const { items } = JSON.parse(fs.readFileSync("data/objects.json", "utf8"));
-const drawingPool = items.filter(
-  (o) => o.category === "drawing" || o.secondary_category === "drawing"
-);
-const pick = drawingPool[Math.floor(Math.random() * drawingPool.length)];
-console.log(`${pick.name} — ${pick.visual_cue}`);
+# Export 5 weird & quirky curiosities as JSON
+node examples/fisher-yates-picker.mjs --category weird --count 5 --format json
 ```
 
 ### Sample JSON Record
@@ -118,4 +136,4 @@ console.log(`${pick.name} — ${pick.visual_cue}`);
 
 ## License
 
-Released under the [MIT License](LICENSE). Attribution back to [Random Object Generator Online](https://randomobjectgeneratoronline.com/) is appreciated when using the dataset in public tools, games, or tutorials.
+Released under the [MIT License](LICENSE). Use the dataset freely in personal, classroom, creative, and commercial projects.
